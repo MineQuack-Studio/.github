@@ -24,8 +24,8 @@ Ce qui vient de quelqu'un d'autre est noté dans le fichier `TIERS.md` du dépô
 ## Rejoindre l'équipe Communauté
 
 1. Créez un compte GitHub (gratuit) et activez la double authentification.
-2. Sur le [Discord](https://discord.gg/s2ph8ktvMQ), ouvrez un ticket **« Rejoindre l'équipe »** :
-   donnez votre pseudo GitHub et dites ce que vous aimez faire.
+2. Ouvrez un ticket sur le [Discord](https://discord.gg/s2ph8ktvMQ) :
+   donnez votre pseudo GitHub et dites-nous ce que vous aimez faire.
 3. Un admin vous invite dans l'organisation MineQuack Studio (vous recevez un e-mail de GitHub à accepter),
    puis dans l'équipe **Communauté**.
 4. Vous voyez alors les dépôts ouverts à la communauté et le tableau de suivi.

@@ -45,7 +45,7 @@ avant qu'il arrive sur le serveur.
 ## Nous rejoindre
 
 1. Venez sur le [Discord](https://discord.gg/s2ph8ktvMQ).
-2. Ouvrez un ticket **« Rejoindre l'équipe »** et dites-nous ce que vous aimez faire
+2. Ouvrez un ticket sur le Discord et dites-nous ce que vous aimez faire
    (avec votre pseudo GitHub si vous codez).
 3. On vous ajoute à l'équipe **Communauté** de cette organisation : vous voyez nos projets,
    vous proposez des idées, vous prenez une tâche et vous envoyez vos modifications.

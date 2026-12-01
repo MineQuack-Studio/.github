@@ -13,4 +13,7 @@ Ce dépôt est public. Il contient :
 
 GitHub utilise ces fichiers dans tous les dépôts de l'organisation qui n'ont pas les leurs.
 
+Ce dépôt n'a pas d'issues : une idée ou un bogue se propose dans le dépôt concerné, ou sur le
+[Discord](https://discord.gg/s2ph8ktvMQ).
+
 Licence : [CC BY-NC-SA 4.0](LICENSE). Crédits : [CONTRIBUTORS.md](CONTRIBUTORS.md).
