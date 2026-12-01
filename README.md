@@ -1,0 +1,16 @@
+# .github — la vitrine de MineQuack Studio
+
+Ce dépôt est public. Il contient :
+
+| Fichier | À quoi il sert |
+|---|---|
+| [`profile/README.md`](profile/README.md) | la page d'accueil de l'organisation, sur [github.com/MineQuack-Studio](https://github.com/MineQuack-Studio) |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | le guide pour contribuer |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | le code de conduite |
+| [`SECURITY.md`](SECURITY.md) | comment signaler une faille, en privé |
+| [`ISSUE_TEMPLATE/`](ISSUE_TEMPLATE) | les modèles d'issues : bogue et idée |
+| [`PULL_REQUEST_TEMPLATE.md`](PULL_REQUEST_TEMPLATE.md) | le modèle de demande de modification |
+
+GitHub utilise ces fichiers dans tous les dépôts de l'organisation qui n'ont pas les leurs.
+
+Licence : [CC BY-NC-SA 4.0](LICENSE). Crédits : [CONTRIBUTORS.md](CONTRIBUTORS.md).

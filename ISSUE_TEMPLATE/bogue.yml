@@ -1,0 +1,100 @@
+name: Bogue
+description: Quelque chose ne marche pas comme prévu.
+title: "[Bogue] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de signaler ce bogue ! Plus vous donnez de détails, plus vite il sera corrigé.
+
+        **Une faille** (tricher, faire planter un serveur, prendre des droits…) **ne s'écrit pas ici** :
+        lisez [comment signaler une faille en privé](https://github.com/MineQuack-Studio/.github/blob/main/SECURITY.md).
+
+  - type: dropdown
+    id: serveur
+    attributes:
+      label: Où ça se passe ?
+      options:
+        - Tout le réseau
+        - Hub
+        - Survie
+        - Créatif
+        - Nawak Land
+        - Événements
+        - Musée
+        - Site
+        - Discord
+        - Banc de test
+        - Autre
+        - Je ne sais pas
+    validations:
+      required: true
+
+  - type: textarea
+    id: ce-qui-se-passe
+    attributes:
+      label: Ce qui se passe
+      description: Décrivez ce qui ne marche pas.
+      placeholder: "Quand je tape /home maison, j'arrive au spawn au lieu de chez moi."
+    validations:
+      required: true
+
+  - type: textarea
+    id: ce-qui-devrait-se-passer
+    attributes:
+      label: Ce qui devrait se passer
+      placeholder: "Je devrais arriver à l'endroit que j'ai enregistré."
+    validations:
+      required: true
+
+  - type: textarea
+    id: comment-le-refaire
+    attributes:
+      label: Comment le refaire
+      description: Les étapes, une par ligne.
+      placeholder: |
+        1. Aller sur la survie
+        2. Taper /sethome maison
+        3. Taper /home maison
+    validations:
+      required: true
+
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Java ou Bedrock ?
+      options:
+        - Java
+        - Bedrock
+        - Les deux
+        - Je ne sais pas
+        - Ça ne compte pas ici (site, Discord…)
+
+  - type: input
+    id: quand
+    attributes:
+      label: Quand ?
+      placeholder: "01/12/2026 vers 21 h"
+
+  - type: input
+    id: pseudo
+    attributes:
+      label: Votre pseudo en jeu (si ça aide)
+      placeholder: "Shamallow_"
+
+  - type: textarea
+    id: captures
+    attributes:
+      label: Captures ou vidéos
+      description: Glissez vos fichiers ici, ou collez un lien.
+
+  - type: checkboxes
+    id: avant-d-envoyer
+    attributes:
+      label: Avant d'envoyer
+      options:
+        - label: Ce n'est pas une faille (sinon, je la signale en privé).
+          required: true
+        - label: Je n'ai mis ni mot de passe, ni adresse IP, ni information privée sur quelqu'un.
+          required: true

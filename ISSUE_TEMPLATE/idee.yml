@@ -1,0 +1,60 @@
+name: Idée
+description: Un mini-jeu, une amélioration, un événement…
+title: "[Idée] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de partager votre idée ! On en parlera ensemble, ici ou sur le Discord.
+
+  - type: dropdown
+    id: serveur
+    attributes:
+      label: Pour quel serveur ou quelle partie du réseau ?
+      options:
+        - Tout le réseau
+        - Hub
+        - Survie
+        - Créatif
+        - Nawak Land
+        - Événements
+        - Musée
+        - Site
+        - Discord
+        - Banc de test
+        - Autre
+    validations:
+      required: true
+
+  - type: textarea
+    id: idee
+    attributes:
+      label: L'idée en une phrase
+      placeholder: "Ajouter un mini-jeu de spleef à Nawak Land."
+    validations:
+      required: true
+
+  - type: textarea
+    id: pourquoi
+    attributes:
+      label: Pourquoi
+      description: Qu'est-ce que ça apporte aux joueurs ?
+      placeholder: "Donner aux joueurs une raison de rester jouer ensemble."
+
+  - type: textarea
+    id: comment
+    attributes:
+      label: Comment vous l'imaginez
+      description: Facultatif, si vous avez déjà pensé aux détails.
+
+  - type: dropdown
+    id: aide
+    attributes:
+      label: Vous voulez aider à la faire ?
+      multiple: true
+      options:
+        - Je peux coder
+        - Je peux construire
+        - Je peux tester
+        - Non, je donne juste l'idée
