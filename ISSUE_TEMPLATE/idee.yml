@@ -2,6 +2,7 @@ name: Idée
 description: Un mini-jeu, une amélioration, un événement…
 title: "[Idée] "
 labels: ["enhancement"]
+projects: ["MineQuack-Studio/2"]
 body:
   - type: markdown
     attributes:

@@ -2,6 +2,7 @@ name: Bogue
 description: Quelque chose ne marche pas comme prévu.
 title: "[Bogue] "
 labels: ["bug"]
+projects: ["MineQuack-Studio/2"]
 body:
   - type: markdown
     attributes:
