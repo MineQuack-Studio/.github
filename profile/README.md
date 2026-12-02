@@ -29,8 +29,7 @@ C'est un projet **bénévole**. Il n'y a pas d'argent en jeu : personne n'est pa
 On le fait pour le plaisir, pour montrer ce qu'on sait faire, et pour apprendre ensemble.
 
 <p align="center">
-  <a href="https://www.minequack.fr"><img src="https://raw.githubusercontent.com/MineQuack-Studio/.github/main/profile/images/site-accueil.png" alt="L'accueil du site www.minequack.fr" width="49%"></a>
-  <a href="https://www.minequack.fr/#serveurs"><img src="https://raw.githubusercontent.com/MineQuack-Studio/.github/main/profile/images/site-serveurs.png" alt="Les serveurs du réseau : le hub, la survie, le créatif et les événements" width="49%"></a>
+  <a href="https://www.minequack.fr"><img src="https://raw.githubusercontent.com/MineQuack-Studio/.github/main/profile/images/site.png" alt="Notre site www.minequack.fr : l'accueil, et les serveurs du réseau (le hub, la survie, le créatif et les événements)" width="100%"></a>
 </p>
 <p align="center"><sub>Notre site, <a href="https://www.minequack.fr">www.minequack.fr</a> : le hub, la survie, le créatif et les événements.</sub></p>
 
