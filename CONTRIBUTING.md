@@ -6,6 +6,12 @@ pour montrer ce qu'on sait faire et pour apprendre ensemble.
 
 Ce guide vaut pour tous les dépôts de MineQuack Studio, sauf ceux qui ont leur propre guide.
 
+> **En bref**
+> - Jamais de secret, jamais de donnée de joueur.
+> - Une idée ou un bogue : une issue, avec le bon modèle.
+> - Une branche par sujet, des commits clairs, un essai sur le banc de test.
+> - Quelqu'un relit avant chaque fusion.
+
 ## Les deux règles d'or
 
 1. **Jamais de secret.** Pas de mot de passe, de jeton, de clé, de fichier `.env`, d'adresse IP
@@ -103,8 +109,8 @@ En envoyant une contribution, vous acceptez qu'elle soit publiée sous la licenc
 
 ## Le respect avant tout
 
-Lisez notre [code de conduite](https://github.com/MineQuack-Studio/.github/blob/main/CODE_OF_CONDUCT.md). En résumé : on est gentil, patient,
-et on aide ceux qui débutent.
+Lisez notre [code de conduite](https://github.com/MineQuack-Studio/.github/blob/main/CODE_OF_CONDUCT.md).
+En résumé : on est gentil, patient, et on aide ceux qui débutent.
 
 ## Une question ?
 

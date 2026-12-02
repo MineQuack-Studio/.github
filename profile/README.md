@@ -33,9 +33,9 @@ On le fait pour le plaisir, pour montrer ce qu'on sait faire, et pour apprendre 
 </p>
 <p align="center"><sub>Notre site, <a href="https://www.minequack.fr">www.minequack.fr</a> : le hub, la survie, le créatif et les événements.</sub></p>
 
-## On cherche du monde 🦆
+## On cherche du monde
 
-On ne veut pas d'un serveur tenu par une seule personne. Tout le monde peut aider, quel que soit son niveau :
+On ne veut pas d'un serveur tenu par une seule personne. Tout le monde peut aider, quel que soit son niveau.
 
 | Vous aimez… | Vous pouvez… |
 |---|---|
@@ -52,23 +52,25 @@ avant qu'il arrive sur le serveur.
 ## Nous rejoindre
 
 1. Venez sur le [Discord](https://discord.gg/s2ph8ktvMQ).
-2. Ouvrez un ticket sur le Discord et dites-nous ce que vous aimez faire
-   (avec votre pseudo GitHub si vous codez).
-3. On vous ajoute à l'équipe **Communauté** de cette organisation : vous voyez nos projets,
-   vous proposez des idées, vous prenez une tâche et vous envoyez vos modifications.
+2. Ouvrez un ticket et dites-nous ce que vous aimez faire (avec votre pseudo GitHub si vous codez).
+3. On vous ajoute à l'équipe **Communauté** : vous voyez nos projets, vous proposez des idées,
+   vous prenez une tâche et vous envoyez vos modifications.
 
 Tout est expliqué dans le [guide pour contribuer](https://github.com/MineQuack-Studio/.github/blob/main/CONTRIBUTING.md).
 
-> **Un bogue ou une idée pour le jeu ?** En jeu : `/report`, `/bug` ou `/suggestion`. Sinon, sur le [Discord](https://discord.gg/s2ph8ktvMQ).
+> **Un bogue ou une idée pour le jeu ?**
+> En jeu : `/report`, `/bug` ou `/suggestion`. Sinon, sur le [Discord](https://discord.gg/s2ph8ktvMQ).
 
 ## Notre technologie, bientôt ouverte à tous
 
 Aujourd'hui, nos dépôts sont privés : seuls l'équipe et les membres de l'équipe Communauté les voient.
 
 Quand le serveur grandira, on publiera une partie de notre travail pour que n'importe qui puisse
-le réutiliser. Cela se fera par **paliers de joueurs** : le premier palier, c'est
-**20 joueurs connectés en même temps**. À chaque palier, l'équipe choisit ce qu'elle publie.
-Les paliers suivants seront annoncés sur le Discord.
+le réutiliser. Cela se fera par **paliers de joueurs**.
+
+- **Premier palier : 20 joueurs connectés en même temps.**
+- À chaque palier, l'équipe choisit ce qu'elle publie.
+- Les paliers suivants seront annoncés sur le Discord.
 
 | Dépôt | Ce qu'il contient |
 |---|---|
