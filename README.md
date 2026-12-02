@@ -5,7 +5,7 @@ Ce dépôt est public. Il contient :
 | Fichier | À quoi il sert |
 |---|---|
 | [`profile/README.md`](profile/README.md) | la page d'accueil de l'organisation, sur [github.com/MineQuack-Studio](https://github.com/MineQuack-Studio) |
-| [`profile/images/`](profile/images) | la bannière, la photo de profil de l'organisation et l'image du site (`site.png`, faite à partir des deux captures `site-accueil.png` et `site-serveurs.png`) |
+| [`profile/images/`](profile/images) | la bannière, la photo de profil de l'organisation et l'image du site (`site.png`, faite à partir des deux captures `site-accueil.png` et `site-serveurs.png`) ; la bannière et l'image du site ont aussi une version de nuit (`-nuit.png`), montrée quand GitHub est en thème sombre |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | le guide pour contribuer |
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | le code de conduite |
 | [`SECURITY.md`](SECURITY.md) | comment signaler une faille, en privé |

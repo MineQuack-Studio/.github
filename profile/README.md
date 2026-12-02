@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MineQuack-Studio/.github/main/profile/images/banniere.png" alt="MineQuack : le canard du réseau, au bord de l'eau" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MineQuack-Studio/.github/main/profile/images/banniere-nuit.png"><img src="https://raw.githubusercontent.com/MineQuack-Studio/.github/main/profile/images/banniere.png" alt="MineQuack : le canard du réseau, au bord de l'eau" width="100%"></picture>
 
 # MineQuack Studio
 
@@ -29,7 +29,7 @@ C'est un projet **bénévole**. Il n'y a pas d'argent en jeu : personne n'est pa
 On le fait pour le plaisir, pour montrer ce qu'on sait faire, et pour apprendre ensemble.
 
 <p align="center">
-  <a href="https://www.minequack.fr"><img src="https://raw.githubusercontent.com/MineQuack-Studio/.github/main/profile/images/site.png" alt="Notre site www.minequack.fr : l'accueil, et les serveurs du réseau (le hub, la survie, le créatif et les événements)" width="100%"></a>
+  <a href="https://www.minequack.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MineQuack-Studio/.github/main/profile/images/site-nuit.png"><img src="https://raw.githubusercontent.com/MineQuack-Studio/.github/main/profile/images/site.png" alt="Notre site www.minequack.fr : l'accueil, et les serveurs du réseau (le hub, la survie, le créatif et les événements)" width="100%"></picture></a>
 </p>
 <p align="center"><sub>Notre site, <a href="https://www.minequack.fr">www.minequack.fr</a> : le hub, la survie, le créatif et les événements.</sub></p>
 
