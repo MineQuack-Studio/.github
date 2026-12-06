@@ -42,10 +42,12 @@ Pas besoin de savoir coder : les constructeurs et les testeurs sont les bienvenu
 ## Proposer une idée ou signaler un bogue
 
 - **Vous jouez ?** En jeu : `/suggestion`, `/bug` ou `/report`. Ou sur le Discord.
+  Un problème avec un joueur (triche, insulte, objet volé) passe toujours par `/report`, jamais par une issue.
 - **Vous êtes dans l'équipe Communauté ?** Ouvrez une issue dans le bon dépôt, avec le modèle
-  **« Idée »** ou **« Bogue »**. Une issue = un seul sujet. Regardez d'abord si elle n'existe pas déjà.
+  **« Bogue »** ou **« Idée ou demande »**. Une issue = un seul sujet. Regardez d'abord si elle n'existe pas déjà.
 - **Une faille** (un moyen de tricher, de faire planter un serveur, de prendre des droits…)
-  ne s'écrit **jamais** dans une issue : lisez [comment signaler une faille](https://github.com/MineQuack-Studio/.github/blob/main/SECURITY.md).
+  ne s'écrit **jamais** dans une issue, même dans un dépôt privé :
+  lisez [comment signaler une faille](https://github.com/MineQuack-Studio/.github/blob/main/SECURITY.md).
 
 ## Suivre les projets : le tableau « MineQuack — suivi »
 
@@ -83,10 +85,33 @@ dites-le simplement : quelqu'un d'autre reprendra, et ce n'est pas grave.
    on parle du code, pas de la personne. Les corrections se font sur la même branche.
 7. **Fusion et mise en ligne :** quand la relecture est bonne, quelqu'un de l'équipe fusionne.
    Personne ne fusionne sa propre demande sans relecture. La mise en ligne sur le serveur est faite
-   par l'équipe, après un essai sur le banc de test.
+   par un admin, après un essai sur le banc de test.
 
 À plusieurs sur un même sujet : partagez une branche et répartissez-vous les fichiers sur le Discord,
 pour ne pas modifier le même fichier en même temps.
+
+## Les scripts Skript : du banc au serveur
+
+Presque tout MineQuack est écrit en Skript (fichiers `.sk`). Un script suit toujours ce chemin :
+
+1. **Sur le banc de test**, rechargez **un seul fichier à la fois** : `/sk reload hub/mon-script.sk`.
+   Jamais `/sk reload all` ni `/sk reload scripts` : tout recharger d'un coup fige le serveur,
+   et on ne sait plus quel fichier a causé une erreur.
+2. **Avant d'envoyer**, lancez le contrôle local, le même que celui de GitHub :
+   `mq verifier <serveur>` (par exemple `mq verifier survie`). Il lance `outils/ci/verifier-ci.sh`
+   du banc et doit finir par « 0 erreur ». Le contrôle de GitHub a peu de minutes par mois et peut
+   être en pause : dites alors dans la demande que le contrôle local est passé.
+3. **Dans la demande de modification**, listez les fichiers à mettre en prod, dans l'ordre (d'abord celui
+   qui définit les fonctions), avec les serveurs. Le modèle a une case pour ça.
+4. **Après la fusion**, un admin met en prod avec `deployer.sh` : il prend la version de `main`,
+   voit ce qui change, puis la confirme. Rien ne part tout seul de GitHub vers les serveurs,
+   et personne d'autre ne copie de fichier sur un serveur.
+
+Le pas à pas complet, commande par commande, est sur la page
+[Bien démarrer](https://github.com/MineQuack-Studio/minequack-dev-env/blob/main/DEMARRER.md) du banc de test.
+Ce que vérifie le contrôle est expliqué dans le
+[guide des scripts](https://github.com/MineQuack-Studio/minequack-skript/blob/main/CONTRIBUTING.md).
+Ces deux pages ne s'ouvrent que pour l'équipe et la Communauté, tant que les dépôts sont privés.
 
 ## Écrire
 

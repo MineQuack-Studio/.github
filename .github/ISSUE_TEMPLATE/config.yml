@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Discord de MineQuack
+  - name: "Un problème en jeu ? Tapez /report"
     url: https://discord.gg/s2ph8ktvMQ
-    about: Pour discuter, poser une question ou demander de l'aide. En jeu, /report, /bug et /suggestion marchent aussi.
-  - name: Signaler une faille (en privé)
+    about: "Un joueur qui triche, un objet perdu, un souci sur un serveur : en jeu, tapez /report (ou /bug, /suggestion). Vous pouvez aussi ouvrir un ticket sur le Discord."
+  - name: "Une question ? Le Discord de MineQuack"
+    url: https://discord.gg/s2ph8ktvMQ
+    about: "Pour discuter, poser une question ou demander de l'aide à l'équipe."
+  - name: "Une faille ? Jamais dans une issue"
     url: https://github.com/MineQuack-Studio/.github/blob/main/SECURITY.md
-    about: Une faille ne s'écrit jamais dans une issue. Voici comment nous prévenir en privé.
+    about: "Une faille ne s'écrit jamais dans une issue, même dans un dépôt privé : la plupart de nos dépôts seront publiés un jour. Voici comment nous prévenir en privé."
