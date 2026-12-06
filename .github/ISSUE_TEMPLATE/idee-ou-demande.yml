@@ -1,5 +1,5 @@
-name: Idée
-description: Un mini-jeu, une amélioration, un événement…
+name: Idée ou demande
+description: Un mini-jeu, une amélioration, un événement, un outil pour l'équipe…
 title: "[Idée] "
 labels: ["enhancement"]
 projects: ["MineQuack-Studio/2"]
@@ -8,6 +8,18 @@ body:
     attributes:
       value: |
         Merci de partager votre idée ! On en parlera ensemble, ici ou sur le Discord.
+        Une issue = un seul sujet. Regardez d'abord si elle n'existe pas déjà.
+
+  - type: dropdown
+    id: genre
+    attributes:
+      label: C'est plutôt…
+      options:
+        - Une nouveauté pour les joueurs
+        - Une amélioration de ce qui existe
+        - Une demande pour l'équipe (un outil, un réglage, une page…)
+    validations:
+      required: true
 
   - type: dropdown
     id: serveur
@@ -21,8 +33,11 @@ body:
         - Nawak Land
         - Événements
         - Musée
+        - Connexion au réseau (proxy, passage d'un serveur à l'autre)
+        - Discord (bot, tickets, rôles)
         - Site
-        - Discord
+        - Panel de l'équipe
+        - Vocal sur le web, statistiques ou autre service
         - Banc de test
         - Autre
     validations:
@@ -40,14 +55,14 @@ body:
     id: pourquoi
     attributes:
       label: Pourquoi
-      description: Qu'est-ce que ça apporte aux joueurs ?
+      description: Qu'est-ce que ça apporte aux joueurs ou à l'équipe ?
       placeholder: "Donner aux joueurs une raison de rester jouer ensemble."
 
   - type: textarea
     id: comment
     attributes:
       label: Comment vous l'imaginez
-      description: Facultatif, si vous avez déjà pensé aux détails.
+      description: Facultatif, si vous avez déjà pensé aux détails. Un dessin ou une capture aide beaucoup.
 
   - type: dropdown
     id: aide
