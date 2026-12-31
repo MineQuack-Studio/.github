@@ -125,6 +125,11 @@ Chaque dépôt a un fichier `CONTRIBUTORS.md`. Dans votre demande de modificatio
 au tableau « Contributeurs » : votre pseudo, votre lien GitHub et ce que vous avez fait.
 Pseudo et lien GitHub seulement : jamais de vrai nom ni d'adresse e-mail.
 
+Prenez le `CONTRIBUTORS.md` du dépôt où vous proposez votre modification : sinon, votre ligne ne fait
+pas partie de la demande. Pour un script, c'est celui de minequack-skript. Dans l'espace du banc, il est
+dans `MineQuack/skript/public/CONTRIBUTORS.md`. Le `CONTRIBUTORS.md` du dossier du banc
+(minequack-dev-env) appartient à un autre dépôt : une ligne ajoutée là n'arrive pas dans votre demande.
+
 Vous avez construit ou testé sans toucher au code ? Demandez-le sur le Discord : on vous ajoute.
 
 ## Licence
