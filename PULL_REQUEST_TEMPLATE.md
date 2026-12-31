@@ -49,4 +49,5 @@
 
 **Pour finir**
 
-- [ ] Je me suis ajouté à `CONTRIBUTORS.md` (si je le souhaite).
+- [ ] Je me suis ajouté au `CONTRIBUTORS.md` de ce dépôt, dans cette demande (si je le souhaite).
+      Pour un script : `MineQuack/skript/public/CONTRIBUTORS.md`, pas celui du dossier du banc.
