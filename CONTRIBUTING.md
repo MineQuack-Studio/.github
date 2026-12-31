@@ -9,7 +9,7 @@ Ce guide vaut pour tous les dépôts de MineQuack Studio, sauf ceux qui ont leur
 > **En bref**
 > - Jamais de secret, jamais de donnée de joueur.
 > - Une idée ou un bogue : une issue, avec le bon modèle.
-> - Une branche par sujet, des commits clairs, un essai sur le banc de test.
+> - Une branche par sujet, des commits au format `feat(survie): ce qui change`, un essai sur le banc de test.
 > - Quelqu'un relit avant chaque fusion.
 
 ## Les deux règles d'or
@@ -76,7 +76,9 @@ dites-le simplement : quelqu'un d'autre reprendra, et ce n'est pas grave.
 2. **Une branche par sujet**, partie de `main`, nommée `pseudo/sujet` (par exemple `zarivox/spleef`).
    On ne travaille jamais directement sur `main`. Si vous ne pouvez pas créer de branche dans le dépôt,
    faites d'abord votre copie avec le bouton **Fork**, et travaillez dedans.
-3. **Des commits petits et clairs**, en français : « Spleef : remise à zéro de l'arène ».
+3. **Des commits petits et clairs**, au format `type(portée): ce qui change`, en français :
+   `feat(survie): fusion des élytres et du plastron`. Le détail est juste en dessous,
+   dans [Le message d'un commit](#le-message-dun-commit).
 4. **Testez sur le banc de test** (dépôt `minequack-dev-env`), jamais sur le vrai serveur.
 5. **Ouvrez une demande de modification** (pull request) vers `main` et remplissez le modèle.
    Écrivez `Closes #12` pour relier l'issue 12 : le mot doit rester en anglais pour que GitHub
@@ -89,6 +91,45 @@ dites-le simplement : quelqu'un d'autre reprendra, et ce n'est pas grave.
 
 À plusieurs sur un même sujet : partagez une branche et répartissez-vous les fichiers sur le Discord,
 pour ne pas modifier le même fichier en même temps.
+
+## Le message d'un commit
+
+On suit la **convention Angular**, qu'on appelle aussi « Conventional Commits ». Tout le monde
+écrit pareil : on voit d'un coup d'œil ce que fait chaque commit, et l'historique reste propre.
+
+```
+type(portée): ce qui change
+```
+
+- **Le type**, en anglais et en minuscules :
+
+  | Type | Quand l'utiliser |
+  |---|---|
+  | `feat` | une nouveauté : un script, une commande, un mini-jeu, un objet |
+  | `fix` | la correction d'un bogue |
+  | `perf` | moins de lag, sans rien changer pour les joueurs |
+  | `refactor` | du code réorganisé, sans rien changer pour les joueurs |
+  | `docs` | un guide, un README, des commentaires |
+  | `chore` | le reste : réglages, rangement, outils |
+  | `revert` | l'annulation d'un commit d'avant |
+
+- **La portée**, entre parenthèses et en minuscules : le serveur ou le sujet touché
+  (`survie`, `hub`, `crea`, `global`, `echecs`, `votes`…).
+- **Deux-points et une espace**, collés à la parenthèse : `feat(survie): `, et pas `feat (survie) :`.
+- **Ce qui change**, en français avec les accents, en une phrase courte : une minuscule au début,
+  pas de point à la fin.
+
+Par exemple :
+
+```
+feat(survie): fusion des élytres et du plastron
+fix(poker): cacher au joueur le dos de ses propres cartes
+docs(banc): expliquer comment couper les scripts d'exemple
+```
+
+Dans GitHub Desktop, cette phrase va dans la case **Summary**, en bas à gauche, avant de cliquer sur
+**Commit**. Le titre de la demande de modification suit le même format.
+Pour aller plus loin : [conventionalcommits.org](https://www.conventionalcommits.org/fr/v1.0.0/).
 
 ## Les scripts Skript : du banc au serveur
 
